@@ -1,0 +1,2 @@
+# Additional dependency for Gemini 3.5 Live Translate support.
+google-genai>=1.47.0
